@@ -1,7 +1,7 @@
 
 # khai báo lớn vô cùng và bé vô cùng
-max_value = float("inf")
-min_value = float("-inf")
+max_value = float("-inf")
+min_value = float("inf")
 
 
 # nhập vao số hóa đơn cần kiểm tra
